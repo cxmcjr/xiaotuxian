@@ -1,0 +1,371 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.back {
+  position: fixed;
+  right: 0px;
+  bottom: 50px;
+  width: 40px;
+  height: 40px;
+  background-color: #aeaeae;
+  border-radius: 5px;
+}
+
+
+
+.entry {
+  height: 500px;
+  background-color: #f5f5f5;
+}
+
+.entry .w {
+  position: relative;
+  height: 100%;
+}
+
+.entry .w .category {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 99;
+  height: 100%;
+  width: 250px;
+  background-color: rgba(4, 4, 4, 0.42);
+}
+
+.category ul li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  padding: 0 12px 0 29px;
+  color: #ffffff;
+}
+
+.category ul li:hover {
+  background-color: #5EB69C;
+}
+
+.category ul li a {
+  display: inline-block;
+  gap: 5px;
+  color: #ffffff;
+  font-style: 14px;
+}
+
+.category ul li a:first-child {
+  font-size: 16px;
+  margin-right: 14px;
+}
+
+.entry .w .banner {
+  position: relative;
+}
+
+.banner .circle {
+  display: flex;
+  gap: 16px;
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+}
+
+.banner .circle li {
+  width: 14px;
+  height: 14px;
+  background-color: rgba(255, 255, 255, 0.5);
+  border-radius: 50%;
+}
+
+.banner .circle li:hover {
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.5);
+  background-color: #ffffff;
+
+}
+
+/* 新鲜好物模块 */
+.w .box-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 112px;
+}
+
+.w .box-hd h2 {
+  font-size: 30px;
+}
+
+.w .box-hd h2 small {
+  font-size: 16px;
+  color: #a1a1a1;
+  margin-left: 35px;
+}
+
+.w .box-hd a {
+  font-size: 16px;
+  color: #a1a1a1;
+}
+
+.box-bd ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.box-bd ul li {
+  width: 304px;
+  height: 404px;
+  background-color: #EEF9F4;
+  text-align: center;
+}
+
+.box-bd ul li a {
+  display: block;
+  width: 304px;
+  height: 404px;
+}
+.box-bd ul li a:hover {
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: all 0.3s ease-in-out;
+  transform: translateY(-10px);
+}
+
+.box-bd ul li img {
+  width: 304px;
+  height: 304px;
+}
+
+.box-bd ul li h3.title {
+  margin: 17.5px 0 15px;
+  font-size: 20px;
+  padding: 0 28px 0 26px;
+  /* 单行文字溢出显示神虐好 */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.box-bd ul li .price {
+  font-size: 22px;
+  color: #AA2113;
+}
+
+.box-bd ul li .price small {
+  font-size: 18px;
+}
+
+/* 人气好物模块 */
+.hot {
+  margin-bottom: 60px;
+}
+
+.hot .box-bd ul li {
+  background-color: #ffffff;
+}
+
+.hot .box-bd ul li .price {
+  font-size: 16px;
+  color: #A1A1A1;
+}
+
+
+/* 热门品牌 */
+.brand {
+  height: 468px;
+  background-color: #F5F5F5;
+}
+
+.brand .box-hd p {
+  display: flex;
+  line-height: 20px;
+  gap: 10px;
+}
+
+.brand .box-hd i {
+  width: 20px;
+  height: 20px;
+  color: #fff;
+  background-color: #dedede;
+}
+
+.brand .box-hd i:hover {
+  background-color: #00BE9A;
+}
+
+.brand .box-bd ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  background-color: #ffffff;
+}
+
+.brand .box-bd li {
+  height: 100%;
+}
+
+.brand .box-bd li a {
+  width: 244px;
+  height: 306px;
+}
+
+.brand .box-bd li img {
+  width: 244px;
+  height: 306px;
+}
+
+/* 服饰板块 */
+.head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 102px;
+  margin-top: 10px;
+}
+
+.head h2 {
+  font-size: 30px;
+}
+
+.head .head-right {
+  display: flex;
+  align-items: center;
+}
+
+.head .head-right .more {
+  font-size: 16px;
+  color: #a1a1a1;
+  margin-left: 65px;
+}
+
+.head .head-right ul {
+  display: flex;
+  gap: 4px
+}
+
+.head .head-right li a {
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+
+.head .head-right li a:hover {
+  color: #ffffff;
+  padding: 3px 8px;
+  background-color: #5EB69C;
+}
+
+.body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.body-l {
+  width: 248px;
+  height: 610px;
+
+}
+
+.body .body-r {
+  display: flex;
+  flex-wrap: wrap;
+  width: 968px;
+  height: 610px;
+}
+
+.body .body-r li {
+  position: relative;
+  width: 242px;
+  height: 305px;
+  padding: 10px 21px 0;
+  border: 2px solid transparent;
+  overflow: hidden;
+  color: #ffffff;
+}
+.body .body-r li p{
+  line-height: 83px;
+  text-align: center;
+}
+
+.body .body-r li:hover {
+  border: 2px solid #00BE9A;
+}
+
+.body .body-r li .mask {
+  position: absolute;
+  bottom: -83px;
+  left: 0;
+  width: 100%;
+  height: 83px;
+  background-color: #00BE9A;
+}
+.body .body-r li:hover .mask {
+  transform: translateY(-83px);
+  transition: all 0.3s ease-in-out;
+}
+
+.body .body-r li a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  line-height: 19px;
+}
+
+.body .body-r li img {
+  width: 200px;
+  height: 180px;
+}
+
+.body .body-r li .title {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.body .body-r li .price {
+  font-size: 22px;
+  color: #AA2113;
+  margin-top: 12px;
+}
+
+.body .body-r li .price small {
+  font-size: 16px;
+}
+
+
+/* 最新专题 */
+.news {
+  margin-bottom: 60px;
+}
+
+.news ul {
+  display: flex;
+  gap: 12px;
+}
+
+.news ul li {
+  flex: 1;
+  height: 355px;
+}
+
+.news ul li .img {
+  width: 100%;
+  overflow: hidden;
+}
+.news ul li .img img:hover {
+  transform: scale(1.2);
+  transition: all 0.3s ease-in-out;
+}
+
+.news .con {
+  height: 67px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 15px;
+  font-size: 14px;
+  color: #666;
+}
+
+.news .con .like {
+  margin-right: 20px;
+}

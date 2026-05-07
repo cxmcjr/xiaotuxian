@@ -1,0 +1,259 @@
+.w {
+  width: 1240px;
+  margin: 0 auto;
+}
+
+/* 快捷导航部分 */
+.shortcut {
+  height: 52px;
+  background-color: #333;
+}
+
+.shortcut ul {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  flex: 1;
+  height: 52px;
+}
+
+.shortcut ul li a {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.shortcut ul li a:hover {
+  color: #5EB69C;
+}
+
+.shortcut ul li:first-child a {
+  color: #5EB69C;
+}
+
+.shortcut ul li.line {
+  width: 1px;
+  height: 12px;
+  margin: 0 15px;
+  background-color: #999;
+}
+
+.shortcut li span {
+  font-style: 18px;
+  margin-right: 4px;
+}
+
+/* header部分 */
+.header {
+  /* 修改层级 */
+  z-index: 999;
+  position: sticky;
+  top: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 132px;
+  background-color: #ffffff;
+}
+
+.header .logo {
+  height: 88px;
+  ;
+  width: 200px;
+  background-color: #7a5d5d;
+}
+
+.header .logo h1 {
+  height: 100%;
+  line-height: 100%;
+}
+
+.header .logo h1 a {
+  display: block;
+  height: 100%;
+  line-height: 100%;
+  background: url(../images/logo.png) no-repeat;
+  text-indent: -9999px;
+  overflow: hidden;
+}
+
+.header .nav {
+  display: flex;
+  gap: 48px;
+}
+
+.header .nav li a {
+  display: block;
+  height: 40px;
+  line-height: 40px;
+}
+
+.header .nav li a:hover {
+  color: #5EB69C;
+  border-bottom: 2px solid #5EB69C;
+}
+
+.search {
+  position: relative;
+}
+
+.search i {
+  position: absolute;
+  top: 9px;
+  font-size: 20px;
+  color: #ccc;
+}
+
+.header .search input {
+  height: 40px;
+  width: 170px;
+  border-bottom: 2px solid #F4F4F4;
+  padding-left: 28px;
+  color: #666;
+  font-style: 16px;
+}
+
+.header .search input::placeholder {
+  font-style: 16px;
+  color: #ccc;
+}
+
+.header .car {
+  position: relative;
+}
+
+.header .car span {
+  font-size: 40px;
+}
+
+.header .car i {
+  position: absolute;
+  top: 0px;
+  left: 20px;
+  font-size: 15px;
+  color: #fff;
+  background-color: #E26237;
+  padding: 2px 5px;
+  border-radius: 9px;
+}
+
+
+/* 网页的底部 */
+.footer {
+  height: 580px;
+  background-color: #F5F5F5;
+}
+
+.slogan {
+  height: 178px;
+  border-bottom: 1px solid #E8E8E8;
+}
+
+.slogan ul {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  height: 178px;
+}
+
+.slogan ul li {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.slogan ul li h5 {
+  width: 58px;
+  height: 58px;
+  /* background-color: #fff; */
+  background: url(../images/sprite.png) no-repeat;
+}
+
+.slogan ul li p {
+  font-size: 28px;
+}
+
+.slogan ul li .two {
+  background-position: 0 -58px;
+}
+
+.slogan ul li .three {
+  background-position: 0 -116px;
+}
+
+.slogan ul li .four {
+  background-position: 0 -174px;
+}
+
+/* 服务模块 */
+.service {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 60px;
+}
+
+.service-left {
+  display: flex;
+  gap: 84px;
+}
+
+.service-left dt {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.service-left dd {
+  margin-bottom: 10.5px;
+}
+
+.service-left dd a {
+  display: block;
+  font-size: 16px;
+  color: #969696;
+  height: 22px;
+  line-height: 22px;
+}
+
+i.icon-customer-service {
+  color: #44ad8c;
+}
+
+.service-right ul {
+  display: flex;
+  gap: 55px;
+}
+
+.service-right ul li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-right ul img {
+  margin-bottom: 10px;
+}
+
+.service-right ul p {
+  font-size: 16px;
+  color: #969696;
+}
+
+/* 版权模块 */
+.copyright {
+  text-align: center;
+  line-height: 30px;
+  margin-top: 100.5px;
+  font-size: 16px;
+  color: #a1a1a1;
+}
+
+.copyright a {
+  color: #a1a1a1;
+
+}
+
+/* 单行文本溢出显示省略号 */
+.ellipsis {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
